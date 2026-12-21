@@ -10,10 +10,12 @@ public class setPriority extends Thread{
         }
     }
     void main(){
-        System.out.println("MAin Thread Name= "+
+        System.out.println("Main Thread Name= "+
                 Thread.currentThread().getName());
         setPriority obj= new setPriority();
-        
+        obj.setPriority(1);
+        obj.start();
+
     }
 }
 
