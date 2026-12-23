@@ -16,3 +16,4 @@
     ranging from 1 to 10.
     > The default priority is set to 5 as excepted.
     > Minimum priority is set to 1.
+    > Maximum Priority is set to 10.
