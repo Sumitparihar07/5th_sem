@@ -1,0 +1,18 @@
+##Thread priorities:
+    Thread priorities are the integers which decide how one thread should
+    be treated with respect to the others.
+    1. Thread priority decides when to switch from one running thread to
+    another, process is called context Switching.
+    2. A thread can voluntarily release control and the highest priority
+    thread that is ready to run is given the CPU.
+    3. A thread can be a pre-empted by a higher priority thread no matter
+    what the lower priority thread is doing.
+    4. Whenever a higher priority thread wants to run it does.
+    5. To set the priority of the thread "setPriority()"
+
+// Priorities in threads
+    1. Priorities in thread is a concept where each thread is having a priority.
+    2. Every object is having priority here which is represented by Numbers
+    ranging from 1 to 10.
+    > The default priority is set to 5 as excepted.
+    > Minimum priority is set to 1.
